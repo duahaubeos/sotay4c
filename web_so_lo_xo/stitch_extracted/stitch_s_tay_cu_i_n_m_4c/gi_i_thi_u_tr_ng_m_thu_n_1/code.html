@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Trường Tiểu học Mỹ Thuận 1 - Sổ Tay Kỷ Niệm</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Gochi+Hand&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+        .decoration-washi-tape {
+            text-decoration-thickness: 8px;
+            text-underline-offset: -2px;
+            text-decoration-color: rgba(255, 183, 206, 0.5);
+        }
+        .font-handwritten {
+            font-family: 'Gochi+Hand', cursive;
+        }
+        .notebook-lines {
+            background-image: linear-gradient(#dce2f3 1px, transparent 1px);
+            background-size: 100% 24px;
+        }
+        .spiral-binding {
+            background: repeating-linear-gradient(
+                to bottom,
+                #837377 0px,
+                #837377 10px,
+                transparent 10px,
+                transparent 40px
+            );
+        }
+        .paper-stack {
+            box-shadow: 
+                2px 2px 0px 0px #f0f3ff,
+                4px 4px 0px 0px #dce2f3,
+                6px 6px 15px rgba(0,0,0,0.1);
+        }
+        .washi-tape-pink {
+            background: #ffb7ce;
+            mask-image: url("data:image/svg+xml,%3Csvg width='100' height='20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0 l5 2 l5 -2 l5 2 l5 -2 l5 2 l5 -2 l5 2 l5 -2 l5 2 l5 -2 l5 2 l5 -2 l5 2 l5 -2 l5 2 l5 -2 l5 2 l5 -2 l5 2 l5 -2 v20 l-5 -2 l-5 2 l-5 -2 l-5 2 l-5 -2 l-5 2 l-5 -2 l-5 2 l-5 -2 l-5 2 l-5 -2 l-5 2 l-5 -2 l-5 2 l-5 -2 l-5 2 l-5 -2 l-5 2 l-5 -2 l-5 2 z' fill='black'/%3E%3C/svg%3E");
+            mask-size: cover;
+            opacity: 0.8;
+        }
+        .washi-tape-blue {
+            background: #a1d1fe;
+            mask-image: url("data:image/svg+xml,%3Csvg width='100' height='20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 2 l10 -2 l10 2 l10 -2 l10 2 l10 -2 l10 2 l10 -2 l10 2 l10 -2 l10 2 v20 l-10 -2 l-10 2 l-10 -2 l-10 2 l-10 -2 l-10 2 l-10 -2 l-10 2 l-10 -2 l-10 2 l-10 -2 z' fill='black'/%3E%3C/svg%3E");
+            mask-size: cover;
+            opacity: 0.8;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#4a4737",
+                        "primary-fixed-dim": "#fab3ca",
+                        "primary-container": "#ffb7ce",
+                        "secondary-fixed": "#cde5ff",
+                        "on-tertiary-container": "#595645",
+                        "on-surface-variant": "#514347",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#9bcbf8",
+                        "on-error": "#ffffff",
+                        "primary": "#864d61",
+                        "on-secondary-container": "#265a81",
+                        "on-primary-fixed": "#360b1e",
+                        "outline": "#837377",
+                        "inverse-primary": "#fab3ca",
+                        "surface-container": "#e7eefe",
+                        "outline-variant": "#d5c2c6",
+                        "surface-container-highest": "#dce2f3",
+                        "inverse-on-surface": "#ebf1ff",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#30628a",
+                        "secondary-container": "#a1d1fe",
+                        "surface": "#f9f9ff",
+                        "inverse-surface": "#2a313d",
+                        "background": "#f9f9ff",
+                        "on-background": "#151c27",
+                        "on-tertiary-fixed": "#1e1c0f",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#f9f9ff",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#d3daea",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f0f3ff",
+                        "on-background": "#151c27",
+                        "surface-tint": "#864d61",
+                        "on-secondary-fixed": "#001d32",
+                        "surface-variant": "#dce2f3",
+                        "on-primary-fixed-variant": "#6a364a",
+                        "tertiary": "#625e4e",
+                        "on-secondary-fixed-variant": "#104a70",
+                        "tertiary-fixed": "#e9e2cd",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#ffd9e3",
+                        "tertiary-fixed-dim": "#cdc6b2",
+                        "on-primary-container": "#7b4458",
+                        "surface-container-high": "#e2e8f8",
+                        "tertiary-container": "#d1cbb6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "page-margin": "2rem",
+                        "gutter": "1rem",
+                        "notebook-padding": "1.5rem",
+                        "line-height-grid": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "label-sm": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "1.0", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-dim min-h-screen font-body-md text-on-surface selection:bg-primary-container">
+<!-- Top Navigation Bar -->
+<header class="bg-transparent text-primary w-full top-0 px-page-margin pt-4 fixed z-40">
+<div class="flex justify-between items-center max-w-[1000px] mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="menu_book">menu_book</span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary drop-shadow-sm">Year 4C Keepsake</h1>
+</div>
+<nav class="hidden md:flex gap-6">
+<a class="text-on-primary-fixed-variant font-bold underline decoration-washi-tape hover:scale-105 transition-transform" href="#">Trang Chủ</a>
+<a class="text-on-surface-variant hover:scale-105 transition-transform" href="#">Kỷ Niệm</a>
+<a class="text-on-surface-variant hover:scale-105 transition-transform" href="#">Thư Viện</a>
+</nav>
+</div>
+</header>
+<!-- Side Navigation (Notebook Tabs) -->
+<aside class="fixed left-0 top-1/2 -translate-y-1/2 rounded-r-xl border-y border-r border-outline-variant flex flex-col w-12 md:w-32 z-50 bg-surface-container shadow-md">
+<div class="py-4 px-2 hidden md:block">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Notebook Tabs</span>
+</div>
+<nav class="flex flex-col">
+<button class="bg-secondary-container text-on-secondary-container font-bold translate-x-2 rounded-r-lg py-3 px-4 mb-1 hover:translate-x-1 transition-all duration-200">
+<span class="material-symbols-outlined block md:hidden" data-icon="auto_stories">auto_stories</span>
+<span class="hidden md:block font-label-sm text-label-sm uppercase tracking-wider">Sept - Dec</span>
+</button>
+<button class="bg-tertiary-fixed text-on-tertiary-fixed py-3 px-4 mb-1 rounded-r-md hover:translate-x-1 transition-all duration-200">
+<span class="material-symbols-outlined block md:hidden" data-icon="palette">palette</span>
+<span class="hidden md:block font-label-sm text-label-sm uppercase tracking-wider">Jan - Mar</span>
+</button>
+<button class="bg-tertiary-fixed text-on-tertiary-fixed py-3 px-4 mb-1 rounded-r-md hover:translate-x-1 transition-all duration-200">
+<span class="material-symbols-outlined block md:hidden" data-icon="celebration">celebration</span>
+<span class="hidden md:block font-label-sm text-label-sm uppercase tracking-wider">Apr - Jun</span>
+</button>
+<button class="bg-tertiary-fixed text-on-tertiary-fixed py-3 px-4 mb-1 rounded-r-md hover:translate-x-1 transition-all duration-200">
+<span class="material-symbols-outlined block md:hidden" data-icon="wb_sunny">wb_sunny</span>
+<span class="hidden md:block font-label-sm text-label-sm uppercase tracking-wider">Summer</span>
+</button>
+<button class="bg-tertiary-fixed text-on-tertiary-fixed py-3 px-4 mb-1 rounded-r-md hover:translate-x-1 transition-all duration-200">
+<span class="material-symbols-outlined block md:hidden" data-icon="photo_library">photo_library</span>
+<span class="hidden md:block font-label-sm text-label-sm uppercase tracking-wider">Gallery</span>
+</button>
+</nav>
+</aside>
+<!-- Main Content Canvas (The Notebook) -->
+<main class="pt-24 pb-32 px-4 md:px-0 flex justify-center">
+<div class="relative w-full max-w-[900px] bg-surface-container-lowest paper-stack rounded-lg min-h-[1200px] flex overflow-hidden">
+<!-- Spiral Binding Decoration -->
+<div class="absolute left-0 top-0 bottom-0 w-8 md:w-12 bg-surface-container-low border-r border-outline-variant z-10 flex flex-col items-center py-8 gap-10">
+<!-- Circular punch holes for spiral -->
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant shadow-inner"></div>
+</div>
+<!-- Content Area -->
+<div class="flex-1 ml-8 md:ml-12 p-8 md:p-12 notebook-lines">
+<!-- Hero Section: Welcome -->
+<section class="relative mb-16">
+<div class="absolute -top-4 -left-4 washi-tape-pink w-32 h-8 -rotate-12 z-20"></div>
+<div class="relative bg-white p-4 shadow-md rotate-1 inline-block border border-outline-variant">
+<img alt="School Gate" class="w-full max-w-2xl h-auto grayscale-0 hover:grayscale transition-all duration-500" data-alt="A sun-drenched photograph of a charming, modern primary school entrance in Vietnam. The building features large windows and colorful murals of children playing. The atmosphere is warm and welcoming, captured in a bright, nostalgic film style with soft shadows and vibrant natural greenery framing the shot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ7okq6KZMciZn9lYyoFBMO1LpUgWSdtrHcHBmPHZZvjafc52tH0HV1koVBec3UcVgPjZ-uHBClLRLPQ2-lLF8A353p-g3l67enAkaGkE9WLejs0e32XIRElF9Wu_64KgJCaaBJ0rnECTqlHjuMwbtHWlCCQUECa0C4UqwP8XANMa9bxgDHdwoPT9mwmf8JQ06IxQOP3RK4c_RP35Q8WY2LzyHEG1coWcTbMSNTHbK_TyHgUYv5q7gsuDG7V4DmXETWvLgcooSLsNU"/>
+</div>
+<h2 class="font-handwritten text-5xl text-primary mt-8 mb-4">Chào mừng đến với Tiểu học Mỹ Thuận 1!</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Nơi ươm mầm những tài năng nhí, nơi mỗi ngày đến trường là một niềm vui và mỗi kỷ niệm đều được nâng niu như những trang sổ tay quý giá.</p>
+</section>
+<!-- Bento Grid Layout for History & Stats -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+<!-- History Card -->
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant shadow-sm relative -rotate-1">
+<div class="absolute -top-2 right-4 flex gap-1">
+<div class="w-3 h-3 rounded-full bg-primary-container"></div>
+<div class="w-3 h-3 rounded-full bg-secondary-container"></div>
+</div>
+<h3 class="font-handwritten text-3xl text-secondary mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+                            Lịch sử hình thành
+                        </h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Trường Tiểu học Mỹ Thuận 1 được thành lập với sứ mệnh mang lại môi trường giáo dục chất lượng cho con em địa phương. Trải qua nhiều thập kỷ, trường đã không ngừng đổi mới cơ sở vật chất và phương pháp giảng dạy, trở thành điểm sáng của giáo dục vùng sông nước.
+                        </p>
+</div>
+<!-- Achievements: Post-it Style -->
+<div class="bg-tertiary-container p-6 shadow-lg rotate-2 relative">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 washi-tape-blue w-24 h-6 z-20"></div>
+<h3 class="font-handwritten text-3xl text-on-tertiary-container mb-4">Thành tích nổi bật 🌟</h3>
+<ul class="space-y-3">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-sm mt-1" data-icon="star" data-weight="fill">star</span>
+<span class="text-on-tertiary-container font-medium">Bằng khen của Bộ Giáo dục về đổi mới sáng tạo.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-sm mt-1" data-icon="star" data-weight="fill">star</span>
+<span class="text-on-tertiary-container font-medium">Giải Nhất Hội thi Giáo viên dạy giỏi cấp tỉnh.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-sm mt-1" data-icon="star" data-weight="fill">star</span>
+<span class="text-on-tertiary-container font-medium">100% học sinh hoàn thành chương trình tiểu học.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Mission Section: Polaroid Style -->
+<section class="flex flex-col md:flex-row gap-12 items-center mb-16">
+<div class="flex-1 order-2 md:order-1">
+<h3 class="font-handwritten text-4xl text-primary mb-6 decoration-washi-tape inline-block">Sứ mệnh của chúng tôi</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+                            "Xây dựng một môi trường học tập hạnh phúc, nơi mỗi học sinh được tự do khám phá bản thân, phát triển tư duy sáng tạo và lòng nhân ái."
+                        </p>
+<div class="flex flex-wrap gap-4">
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-bold shadow-sm">#HọcTậpHạnhPhúc</span>
+<span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-bold shadow-sm">#MỹThuận1</span>
+<span class="px-4 py-2 bg-tertiary-fixed text-on-tertiary-fixed rounded-full text-sm font-bold shadow-sm">#TươngLaiXanh</span>
+</div>
+</div>
+<div class="w-full md:w-72 order-1 md:order-2">
+<div class="bg-white p-4 pb-12 shadow-xl border border-outline-variant -rotate-3 hover:rotate-0 transition-transform duration-300">
+<img alt="Students learning" class="w-full aspect-square object-cover mb-4" data-alt="A candid, heartwarming photograph of a diverse group of primary school children in a brightly lit, modern classroom. They are laughing and collaborating over a science project. The lighting is soft and natural, emphasizing the pastel-colored walls and the joyful expressions. The image has a clean, high-end documentary feel with a shallow depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTcx0ugAX_1V4kMs-RZj641yv54huyLw0G7rD5OC8gxNkLuoZ-u6Isk9Nytw1tnLoy7AZd034jAdnx7a8LO1tAnpeWk7r2as_A_mIGasWoB1O91pfjq6tlM6uqmvf_jG6Np6C-RB3hUjzlgsZfOWy5PHMQfxD0DXiQGFX4z1IcqpuLekF1GqbC78I6J0wY5oX2KXkRL9cdfhizCGuTMr5EuvV2Pfk9Ia8Ud7f_GBeDXxzzwixcBwsQuG-gXjd1tKFfphiHfNbxYRmw"/>
+<p class="font-handwritten text-center text-xl text-outline">Lớp học hạnh phúc ❤️</p>
+</div>
+</div>
+</section>
+<!-- Decorative Doodle Area -->
+<div class="mt-20 border-t border-dashed border-outline-variant pt-8 flex justify-center gap-12 opacity-40">
+<span class="material-symbols-outlined text-5xl" data-icon="draw">draw</span>
+<span class="material-symbols-outlined text-5xl" data-icon="palette">palette</span>
+<span class="material-symbols-outlined text-5xl" data-icon="auto_stories">auto_stories</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Mobile Only) -->
+<footer class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-4 bg-surface-bright border-t-2 border-dashed border-outline-variant shadow-lg">
+<a class="flex flex-col items-center justify-center text-on-primary-container bg-primary-container rounded-full px-6 py-1 scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+<span class="font-label-sm text-label-sm">Messages</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="star">star</span>
+<span class="font-label-sm text-label-sm">Star Moments</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</footer>
+</body></html>

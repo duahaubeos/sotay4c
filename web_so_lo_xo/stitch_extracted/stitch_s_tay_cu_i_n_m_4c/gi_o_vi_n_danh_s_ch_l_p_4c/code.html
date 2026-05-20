@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#4a4737",
+                    "primary-fixed-dim": "#fab3ca",
+                    "primary-container": "#ffb7ce",
+                    "secondary-fixed": "#cde5ff",
+                    "on-tertiary-container": "#595645",
+                    "on-surface-variant": "#514347",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed-dim": "#9bcbf8",
+                    "on-error": "#ffffff",
+                    "primary": "#864d61",
+                    "on-secondary-container": "#265a81",
+                    "on-primary-fixed": "#360b1e",
+                    "outline": "#837377",
+                    "inverse-primary": "#fab3ca",
+                    "surface-container": "#e7eefe",
+                    "outline-variant": "#d5c2c6",
+                    "surface-container-highest": "#dce2f3",
+                    "inverse-on-surface": "#ebf1ff",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#30628a",
+                    "secondary-container": "#a1d1fe",
+                    "surface": "#f9f9ff",
+                    "inverse-surface": "#2a313d",
+                    "background": "#f9f9ff",
+                    "on-background": "#151c27",
+                    "on-tertiary-fixed": "#1e1c0f",
+                    "error-container": "#ffdad6",
+                    "surface-bright": "#f9f9ff",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#d3daea",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f0f3ff",
+                    "on-background": "#151c27",
+                    "surface-tint": "#864d61",
+                    "on-secondary-fixed": "#001d32",
+                    "surface-variant": "#dce2f3",
+                    "on-primary-fixed-variant": "#6a364a",
+                    "tertiary": "#625e4e",
+                    "on-secondary-fixed-variant": "#104a70",
+                    "tertiary-fixed": "#e9e2cd",
+                    "on-error-container": "#93000a",
+                    "primary-fixed": "#ffd9e3",
+                    "tertiary-fixed-dim": "#cdc6b2",
+                    "on-primary-container": "#7b4458",
+                    "surface-container-high": "#e2e8f8",
+                    "tertiary-container": "#d1cbb6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "page-margin": "2rem",
+                    "gutter": "1rem",
+                    "notebook-padding": "1.5rem",
+                    "line-height-grid": "24px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "label-sm": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "headline-lg": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "1.0", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #f0f0f0;
+            background-image: radial-gradient(#d1d1d1 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .notebook-container {
+            max-width: 1000px;
+            min-height: 100vh;
+            background-color: #fffdfa;
+            background-image: linear-gradient(#e5e7eb 1px, transparent 1px);
+            background-size: 100% 24px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1), 5px 0 0 #f3f4f6, 10px 0 0 #e5e7eb;
+            position: relative;
+        }
+        .spiral-binding {
+            position: absolute;
+            left: -20px;
+            top: 20px;
+            bottom: 20px;
+            width: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            z-index: 10;
+        }
+        .spiral-ring {
+            width: 30px;
+            height: 10px;
+            background: linear-gradient(to bottom, #d1d5db, #9ca3af, #d1d5db);
+            border-radius: 5px;
+            box-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        .washi-tape {
+            mask-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 20" xmlns="http://www.w3.org/2000/svg"><path d="M0 0 L5 2 L10 0 L15 3 L20 1 L25 4 L30 0 L35 2 L40 0 L45 3 L50 1 L55 4 L60 0 L65 2 L70 0 L75 3 L80 1 L85 4 L90 0 L95 2 L100 0 V20 L95 18 L90 20 L85 17 L80 19 L75 16 L70 20 L65 18 L60 20 L55 17 L50 19 L45 16 L40 20 L35 18 L30 20 L25 17 L20 19 L15 16 L10 20 L5 18 L0 20 Z" fill="black"/></svg>');
+            -webkit-mask-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 20" xmlns="http://www.w3.org/2000/svg"><path d="M0 0 L5 2 L10 0 L15 3 L20 1 L25 4 L30 0 L35 2 L40 0 L45 3 L50 1 L55 4 L60 0 L65 2 L70 0 L75 3 L80 1 L85 4 L90 0 L95 2 L100 0 V20 L95 18 L90 20 L85 17 L80 19 L75 16 L70 20 L65 18 L60 20 L55 17 L50 19 L45 16 L40 20 L35 18 L30 20 L25 17 L20 19 L15 16 L10 20 L5 18 L0 20 Z" fill="black"/></svg>');
+        }
+        .decoration-washi-tape {
+            text-decoration-line: underline;
+            text-decoration-style: solid;
+            text-decoration-thickness: 8px;
+            text-underline-offset: -2px;
+            text-decoration-color: rgba(255, 183, 206, 0.5);
+        }
+        .polaroid-shadow {
+            box-shadow: 2px 4px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-surface">
+<!-- Sidebar Navigation Shell -->
+<nav class="fixed left-0 top-1/2 -translate-y-1/2 rounded-r-xl border-y border-r border-outline-variant bg-surface-container shadow-md flex flex-col w-16 md:w-32 z-50">
+<div class="p-2 text-center border-b border-outline-variant mb-2">
+<span class="font-headline-md text-headline-md text-primary">4C</span>
+</div>
+<a class="bg-secondary-container text-on-secondary-container font-bold translate-x-2 rounded-r-lg py-3 px-4 mb-1 hover:translate-x-1 transition-all duration-200 flex flex-col items-center gap-1" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider hidden md:block">Sept - Dec</span>
+</a>
+<a class="bg-tertiary-fixed text-on-tertiary-fixed py-3 px-4 mb-1 rounded-r-md hover:translate-x-1 transition-all duration-200 flex flex-col items-center gap-1" href="#">
+<span class="material-symbols-outlined">palette</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider hidden md:block">Jan - Mar</span>
+</a>
+<a class="bg-tertiary-fixed text-on-tertiary-fixed py-3 px-4 mb-1 rounded-r-md hover:translate-x-1 transition-all duration-200 flex flex-col items-center gap-1" href="#">
+<span class="material-symbols-outlined">celebration</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider hidden md:block">Apr - Jun</span>
+</a>
+<a class="bg-tertiary-fixed text-on-tertiary-fixed py-3 px-4 mb-1 rounded-r-md hover:translate-x-1 transition-all duration-200 flex flex-col items-center gap-1" href="#">
+<span class="material-symbols-outlined">wb_sunny</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider hidden md:block">Summer</span>
+</a>
+<a class="bg-tertiary-fixed text-on-tertiary-fixed py-3 px-4 mb-1 rounded-r-md hover:translate-x-1 transition-all duration-200 flex flex-col items-center gap-1" href="#">
+<span class="material-symbols-outlined">photo_library</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider hidden md:block">Gallery</span>
+</a>
+</nav>
+<!-- Main Notebook Layout -->
+<main class="notebook-container mx-auto my-8 px-notebook-padding py-8 relative overflow-hidden">
+<!-- Spiral Binding Mockup -->
+<div class="spiral-binding md:flex hidden">
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+<div class="spiral-ring"></div>
+</div>
+<!-- Top App Bar Content -->
+<header class="flex justify-between items-center max-w-notebook mx-auto mb-12 px-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-4xl">menu_book</span>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-primary drop-shadow-sm">Year 4C Keepsake</h1>
+</div>
+<div class="hidden md:flex gap-6">
+<span class="text-on-primary-fixed-variant font-bold underline decoration-washi-tape cursor-pointer">Sổ liên lạc</span>
+<span class="text-on-surface-variant hover:scale-105 transition-transform cursor-pointer">Hoạt động</span>
+<span class="text-on-surface-variant hover:scale-105 transition-transform cursor-pointer">Kỷ niệm</span>
+</div>
+</header>
+<!-- Teacher Section -->
+<section class="mb-16 relative">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 z-20 w-32 h-8 bg-primary-container opacity-60 washi-tape rotate-1"></div>
+<div class="bg-surface-container-lowest p-8 rounded-xl polaroid-shadow border border-outline-variant max-w-2xl mx-auto flex flex-col md:flex-row items-center gap-8 -rotate-1">
+<div class="relative">
+<div class="w-48 h-48 rounded-lg overflow-hidden border-8 border-white shadow-inner">
+<img alt="Cô giáo Hiền" class="w-full h-full object-cover" data-alt="A professional and warm portrait of a female teacher in her late 30s, smiling kindly. She is wearing a soft pastel pink traditional Vietnamese Ao Dai. The background is a brightly lit, slightly blurred classroom with colorful educational posters. The lighting is soft and natural, creating an inviting and nostalgic atmosphere suitable for a school scrapbook." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBKGQsEoZfFPy7U3L9LtNXRWcjIb0y2k6qJPJkpwH6S6k0zM_tCGMr8CYp8p-OtNXGEF-4zXR4KCJflng6uSmoabmhHF21JqNaReOxPwJl0vFK4WUYF1LCcK4TUbTx_4aiS5F2Fqn_BoUmSSmNZUvkAiks1aubJapI_Zj1Yd5tI_jsJ9msHZm6gfsXJgNvzl3hwSztSbsMPO_JcXTEAEZiyFoKGwfZLXoC8a-I3fYgPaNaUWyQwIT2QaRkthjeDxx8hOdX6tYWIuhB"/>
+</div>
+<div class="absolute -top-4 -right-4 w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center shadow-md rotate-12">
+<span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<div class="text-center md:text-left flex-1">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Cô giáo Hiền</h2>
+<p class="text-on-surface-variant font-body-lg mb-4 italic">"Mỗi học sinh là một bông hoa rực rỡ, và cô rất vinh dự khi được là người chăm sóc khu vườn 4C này."</p>
+<div class="flex flex-wrap justify-center md:justify-start gap-3">
+<span class="px-3 py-1 bg-tertiary-container text-on-tertiary-container rounded-full text-label-sm font-label-sm uppercase tracking-wider">Chủ nhiệm lớp 4C</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-label-sm font-label-sm uppercase tracking-wider">12 năm kinh nghiệm</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Students Grid Section -->
+<section class="px-4">
+<div class="flex items-center gap-4 mb-10">
+<div class="h-px flex-1 bg-outline-variant"></div>
+<h3 class="font-headline-md text-primary flex items-center gap-2">
+<span class="material-symbols-outlined">group</span>
+                    Thành viên lớp 4C
+                </h3>
+<div class="h-px flex-1 bg-outline-variant"></div>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-y-12 gap-x-8">
+<!-- Student Card Template (Repeated Loop Logic) -->
+<!-- Note: In a real app we would loop, here I'll generate unique vibes for the first few and repeat for volume -->
+<!-- Student 1 -->
+<div class="relative group">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-20 h-6 bg-secondary-container opacity-70 washi-tape -rotate-3 group-hover:rotate-0 transition-transform"></div>
+<div class="bg-white p-2 pb-6 polaroid-shadow border border-outline-variant rotate-2 group-hover:rotate-0 transition-transform">
+<img alt="Student" class="w-full aspect-square object-cover mb-4" data-alt="Close up portrait of a cheerful young Vietnamese boy in a white school uniform, smiling widely at the camera. Soft natural sunlight illuminates his face. The photo has a clean white border typical of a physical printed photo. The mood is joyful and energetic, representing a happy school day." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXBDDW8NdEkSbywAkNbNHpSSbl9f3bj17qCxqiymyRaOp-tUQtroUjvevaI8oUVF12MWXSFxlNZMQnK4yS0n-gX0lrzd4kyKtcIkniB_ep4cIWcfjpsWKUS4kplnUIFRh1XPBKUErCigvhQ-KhCFdyqe7tOwRCTLSrGHQR9cs-3B-PSpkmWj_g4N6zl4TMwtmOOUOgfa_uQGCaDm3ns3kiz3pbcYDSIFo3H94PkIamv8eRCp6-onL6fr9hWpT7LJr5Bf4ZinIgTYYJ"/>
+<p class="text-center font-headline-md text-sm text-on-surface-variant">Minh Anh</p>
+</div>
+</div>
+<!-- Student 2 -->
+<div class="relative group">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-20 h-6 bg-primary-container opacity-70 washi-tape rotate-6 group-hover:rotate-0 transition-transform"></div>
+<div class="bg-white p-2 pb-6 polaroid-shadow border border-outline-variant -rotate-1 group-hover:rotate-0 transition-transform">
+<img alt="Student" class="w-full aspect-square object-cover mb-4" data-alt="Portrait of a young Vietnamese girl with neat pigtails and a bright yellow ribbon. She is wearing a school uniform and looking directly at the camera with a shy but happy expression. The background is a soft blue classroom wall. The image is styled as a vintage polaroid print with slightly faded warm tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9MC2Qj77XshWzW-ahGDZwtq8owDMMEhCFp1qC0u7e0xhbY7cRGu6LHC2o232DoKKUp6CvKHRlLwfF1x60JbbJasEMQ3asbVLK2TG_hqNnleEvhsFewLs4IT6TW5u3Qfcoqb_69dITSEsBPqVAm0qfv8K5if9KM3p_A05o8IBHpAE2dP2XmpH9JtIaMcr8WcfO-BBzR-c4ez1cGApyvcBgYnOU-OAqu28bv6o_D--4KN1pLxxP6O-uVJUjlDpgJO_OQCi451ql5oYi"/>
+<p class="text-center font-headline-md text-sm text-on-surface-variant">Linh Chi</p>
+</div>
+</div>
+<!-- Student 3 -->
+<div class="relative group">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-20 h-6 bg-tertiary-container opacity-70 washi-tape -rotate-2 group-hover:rotate-0 transition-transform"></div>
+<div class="bg-white p-2 pb-6 polaroid-shadow border border-outline-variant rotate-1 group-hover:rotate-0 transition-transform">
+<img alt="Student" class="w-full aspect-square object-cover mb-4" data-alt="A portrait of a young primary school student with glasses, looking studious and smiling. He is wearing a blue school shirt. The photo has a soft, warm lighting filter applied to evoke a sense of nostalgia. Styled as a physical keepsake photo taped into a scrapbook with irregular edges." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG2-Aq6d6MXsu3fXni9CUqbzcpqNRrGp1KBxtPCnIQos3HdXWAlrlXvHYZVJQzNo4GLn6pVnANyW_IMFagg7j8wwKeZYZeRDGy0eIW2QebA2XDXDd6W7UdHSPbuszSOdy_S7YVK_k6jB_SHkiBgQnyKpz_JKKy0afo3F_iSZlZ-jlaP2yyBqWAkie0Yknfk9nsQz73lZa8SBcqUOXCYNy6LoaIgS3YyOD94Zf9t8Up_gjykjXlUz-YTcJN75KbClLvGEBeytkEUoAU"/>
+<p class="text-center font-headline-md text-sm text-on-surface-variant">Đức Hùng</p>
+</div>
+</div>
+<!-- Repeating items to fill the grid (Placeholder style) -->
+<!-- Student 4 -->
+<div class="relative group">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-20 h-6 bg-secondary-container opacity-70 washi-tape rotate-4 group-hover:rotate-0 transition-transform"></div>
+<div class="bg-white p-2 pb-6 polaroid-shadow border border-outline-variant -rotate-3 group-hover:rotate-0 transition-transform">
+<img alt="Student" class="w-full aspect-square object-cover mb-4" data-alt="Portrait of a young student in a classroom setting, vibrant colors, bright lighting, school keepsake style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEym0sPuaoELh0K3hOG-52vo_BcMTy1gf5vpfVpsaHoIHKQeZ8w2QYRc3otqbigI7j-dBw7uVqb3VcXpUXnUhQGkCF5C_2LzXoc1y9D9Rwu6JdiuCFMpt7Ezk2f1LsMH69nOqkI9lx9GKoRURSd8u8BKbxTXw8wKaF4DlwSSK4mLSnLpNDCrDN6n0lZ6JtV6ARayMFWl53gvH6OP4XvogzZR7pbHXRmkL5pi3KxrofXRTeTruZWuT4iOBArPY-uly375nV1hFI-Nfa"/>
+<p class="text-center font-headline-md text-sm text-on-surface-variant">Phương Vy</p>
+</div>
+</div>
+<!-- Student 5 -->
+<div class="relative group">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-20 h-6 bg-primary-container opacity-70 washi-tape -rotate-5 group-hover:rotate-0 transition-transform"></div>
+<div class="bg-white p-2 pb-6 polaroid-shadow border border-outline-variant rotate-4 group-hover:rotate-0 transition-transform">
+<img alt="Student" class="w-full aspect-square object-cover mb-4" data-alt="Portrait of a young student in a classroom setting, vibrant colors, bright lighting, school keepsake style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqGIVUcRwLdE8NMrk-UJhGBYK53vfSxuQzRv_jpG9cf4T6d-Zh2TWsJf859MHNpnFMeGehWQEEN2qrCpcmTW58smOAqOytYFRi_O1i8GaB-TPb5LPcB0qLRLgvhIXWzd29TXL_F5PZgwd08bxzC0d2fINVjT436pbu240g5GyCXNX99lwctR7oFTszrDEJRBNiUOSpTF0AHnJBRc4NiON1Re3TNpJPnCCv3MgEE5c2DjhukVRXNhsGPFxG2M-zmUFmju5LrxIq_ztV"/>
+<p class="text-center font-headline-md text-sm text-on-surface-variant">Gia Bảo</p>
+</div>
+</div>
+<!-- Repeat volume -->
+<!-- Student 6-30 placeholders -->
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-tertiary-container opacity-60 washi-tape rotate-2 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant -rotate-1 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAKsGQuZ7-vQ1hLr0fd7V0PZHl51FnxLAp8Cohwb7HXRYRIAoGo7jiprPIOM5U4Pl7CFcpXX3Vg6G2SpFBGopoArJA2BK2wLsygC0aTBONKvARtNcjbUk86MVIXy3bz6QzzBldTJemcyFcMJa5jQPYjSDN6jnldkko5Z_tAOLH1V3t68qxAx_ULDQpopU6nXTkrBOr6UNHqqEMslJtcnanvjAUtBjIv70E4qG9p5neMWvZMB9XGRt8a7fvfjr-yQ60OwLX8JL9NNYY"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Khánh Linh</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-secondary-container opacity-60 washi-tape -rotate-3 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant rotate-2 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_obN0YzBcQSOTT_AS5m0DkLlsCU58ambVoQrqqByyXs6ZYcD7st-FrbTj_K6JC8oPpi399XrhteIKLUXJn-wBBo9-io4Eeb6bSrMBNpmb4yePMpNLEAtbEffKLsdO9dFg-mUV_xfBwuYtTD6zTy5YWemF-YGWO-l5CoZMsklTpUMzaiyqyWHU_j01o1JeFnxoLvyzoY3jsFODEa52Qw58UsQnVJ_b87iAOxD6Nd6yvFt1dFsIU2glhB4bGJhnzJUop9N_KOhjbiRX"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Thành Trung</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-primary-container opacity-60 washi-tape rotate-4 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant -rotate-2 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDinYqiASjaUxO2X9zso8TAQ7uPFl0MUcVyW40jcL1PMKbIU1iCXDPfxv4KnWSCUXn0OSLOJpSimo8uGeLWhtHvEM6aUA5aazTFpRU1DSBmZSPQ715p1aK17wW76huC9hU76YubFZNmkf6igNwgKv9QAdNF0KbIFSulqebRgRd41HnncgTwNeg4xWL5rDnnAW8Xw9R8TcwNFOZJkjD6427wI4DuQkPg0iCCtxBKHW8QGHvzeq14wXa6gjt6BFrFD_-0vURIcUet4axJ"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Ngọc Diệp</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-tertiary-container opacity-60 washi-tape -rotate-5 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant rotate-1 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE8QuVA9TdXym2fNveTk6M2m84UCzqkhkUyAgoUscRvmY4_1aCewiDYyRJz8SULUUC3X8zLRP8KwDz-biCSBCsTL8a_M9vGVurTkGXIZPA9UuS2Jy_hGUXS-HTAUppexzNPgqGgdr9wYZ0HEoQyaRHYqXeybZVj0ut9Xnk0y9hwuCiguOZip9JRP9GkGisKcQtXlYNI_ZXLi2hdMYobcARNCrGnJK2kse_g6PCmTDem5u1mO2JIWNQXmqnNjKmqDzOUydgWb_O-I10"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Hữu Phước</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-secondary-container opacity-60 washi-tape rotate-1 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant -rotate-4 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyV4lv9XHWr5oix26EehBLjCw2Xgdc92eiJN-uJEn7Cnc36IrtEaxxknXlf7iJXp3yuE-AV9bSAB-If2TRVn6jTcTaKgGq1VKEyIaSL9BgZprbFbelJOvMEq-4tf0LQhag3ng_Vr0R7jOqwlVE-EjPxvfj0pIrfulMTnG9NLqqpT9cuT8gCABc1izgSUf2gxCqooip3Y-xGORTT_DzzS5-MfyXN8e-nFJqQ90WXw_0h-ZIFZGYVFg70vjVf-4kp3rmFuEKjWgi-2Pl"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Bảo Ngọc</p></div></div>
+<!-- Generating more to fulfill '30-35 students' requirement efficiently -->
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-primary-container opacity-60 washi-tape rotate-2 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant -rotate-2 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuARWgka7iBnkBN7U3y5bCBVjx2yW6o5Wl37KuMVixDQwuTerDW15O28UPhwfKNjoa6OeQBqs42CJx1FwRVeO82X1d2xRA29Q56BQe-qjJPPmODlgtWimDbGjFeoGoFtDihzYvQJSPBlCMW2d65SEp45s8hDTJ2BoUy7vhQZyPaRMjVGjYfMEuzW9ZgufqBSKuADAWbtktWWxWwnxekAs0-RLY3e80q3Tleu5K8JnhZRN1Lgq52MVqT7Vp3ugOqN4Y8cOn2fvfrlaUIB"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Lan Hương</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-secondary-container opacity-60 washi-tape -rotate-3 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant rotate-3 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArwpALmQ39xCtfRrqLTCw1n3cuhUzs5S-cs7MTXbJc1ojj0SdBXtq7IrHYwpP_oqpyuScwAuKv9YqEf9SO5qoTCjkrc-H4un_3l5y4ZBO3NdPb_BEWpv4lWlWHn09Gw7ncuDPDw4gBsB1oNaZ5QXUWDEYSS6OIZe2crZgcwOMdihfOtdpS05YQF7py2Tz2TvwE-kvPmsyoUI_AQSchSD9yuEc9MLBuiPKVS5z4vtjV921NqZhSBXK5gP-VdS_iu_3LAlX24Rtt1Svw"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Hà My</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-tertiary-container opacity-60 washi-tape rotate-4 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant -rotate-1 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEfJJz79MRj61YEQ65RRMqzn1PIGJZsjOv7Fz7Bj2FbGlvjYBy7JYPlIVLTTBRgYU37xsht1HpJcWHDWmnObCd3P_hIKZYMjyW0Fv-xS2aFEVZpQkj49TiIkjLKlnvPI9t_nWflhUCL_6eg4w7Wo1I_GKz9O-3XjNoMVr085apTfmJoc95UL1mocfnlKH0lEceWjM8wJpsC6jDg7zCdGn6wWkfdOJO_afjMDiiFKxkTXxilBOxoVTC7LlhGDNF5dGDpyRDbgGs6yvn"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Tùng Anh</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-primary-container opacity-60 washi-tape -rotate-2 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant rotate-2 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWC5Z7Fk4Sas5Y0s-4INxXbzjt-TcsPiX9g2nSw9jypGvNzsAcQ6NcD5zrzLZiR5msv4fkCvbqEXZDFKcTl4324T9L-BchubIG1h63eQerYzCGInbSHW_Tles-5vGRn-jJMsKPN_KJC0ATXFAnAAVKu9gAxS1YKjmAZSQZ3g3FLMigXe37OrFy1ZL7JMPG_fFOnE4NEuZaFJlbHYtwaWDk_10uOeB7M0mVK19ezUh4VeNr8k2Gko_xhc9KAnBQf963IWF1EGPBz58o"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Minh Nguyệt</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-secondary-container opacity-60 washi-tape rotate-5 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant -rotate-3 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAX-6PvEXr_WtmT8_adIiuxxnds38y1uFRWW_kEsWqOyrULhcfE92oy0-ZMsjSvFIllkXWc3NyIMZ3sqYEe2O0R58Rb33CEum-j6RT-1dVBgG2yuQSKr9ioRqnl6sBHvwnxbfbPcQ-0a-uixwMFjas-COLR1AXyPn1TOl8kt_PycOr9AIU3EzbsXWz7HKO_U461r3wQWKx8A5dLU6dTjc370BO0lAdHFF-KYsOscsdhtbeMy0p0uHa5B3h-cz9eNZV20DV760lYp5Qq"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Tuấn Kiệt</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-tertiary-container opacity-60 washi-tape -rotate-1 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant rotate-4 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkDWWK6Mp6YbVvXQsOSSyfhwNjs6KwIpxnhF0q4KPZ0IScCX0HPD6Hb5eV-piDzi35hn2Sn8jBhuvDzYcN3uPxm1YTj99J_OiImRNojf9ub6GDCl55u524xbnMlVQCe8iBKwE2pcdaYgTEKrOi-xJYGOKuA-v7V5Ip9LdwLcpxybYgIDLM4RuofR2DmiCNWHhDGJCXsfpKYEIGSSeCJbbQ196JMItzAEqjPnXL97vYxdkjdlpF8BZS4T6Asoq70emLH5bTqd5vXPCB"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Nhật Nam</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-primary-container opacity-60 washi-tape rotate-3 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant -rotate-2 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTxXfNziiU5ef3wHGqKwb0f0o3zaTrYWCGYtCOqdEcW2WlXFHt4h7EapPy0PGmPM_PP6_M3sQ9bEBi_28tEH1Z4ViflrEhNWw3WNEU65bU6PTSvgqFVnTrdmGcydXroa02DGeVjQ9Wezx5x1gwQjd68E4n1DDbkuARF6kF9cgBvH0BHkYKaQzMJWxiz_8CTRKRtjBZYPrVoHTNHD9_GKCESLmUQ7ydAFReN0bsQhNL1dXb0s7ZLXD6pSVfWSYe9e4OKfU3kiglErHN"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Kiều Anh</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-secondary-container opacity-60 washi-tape -rotate-4 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant rotate-1 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv_Chd7vY9kZneN5g8rNETWNFRota-4zOHtaPnkX4DddRNXBdc9Wd5ecTe1eYelUrP53UEfphA5-xZ-vyLM5pl0yUU-TBPVYZaqXYujgxuLMSu_FFzFFJP-aAvTHHeASGjlMCLRUfBNZ9Y_h9OfexY6jqmq3lkDuHnZRC7nZQNYZHmcqI8I8sWrqNxENHhZb2rgefV8Siv22SLzQRaxDXsGgxXOTCOQY5n8Hj1h6Umtnxsc82GCfbGdETa0t4w8POiRVyJA6LuybJb"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Đình Trọng</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-tertiary-container opacity-60 washi-tape rotate-2 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant -rotate-5 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrYSvxbxyg_WSE7UZSdz0l2OBMxOo63_8wsjBEEGHgqWUPqO0Zy_vvCp8zVjaQtXWI88IYP6eRyh71BEdXQNNAneBhDW2LPS6l3eBiV9MPSsrxTlvnwdH7P5Qxh2Uun6H0ioDTAxqKYqojXWEluy5VgPoFOQy8aRPZpXqD6C6jOXG32JATI0eYDmN7QjMud4X6DilQecGMAtx0i_pnNVE2kCRxhGssQUUacDisImvP0g7fPUL5ts2MML477-2JsoHTAjsxR5wjowlX"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Minh Khuê</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-primary-container opacity-60 washi-tape -rotate-3 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant rotate-3 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMiunnQcEf5SuWrF0nc1IJs8EfIFm8jZANyUHs8CeT-4iHq8ZV93TfnlgDQj14qzz7eD8b0YNy-0TK3V4MuB1Bt04CotSpjYz1MpgO6JA2DGqhRElBKOlAbXhr0MvMueLC7JPT5HHD-F9WDR47oNIM0FU5_BhqHQus-MmiXak7I4pAB1xz3jNUI9fCm5mxSPmb_kKCp0FzTvtC67LJL2IZu8ZioYC9fzbyLi4JuMauCPKaUxsZRhSH5R5IGQo76vpxFqm4I5sDKJeS"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Thái Sơn</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-secondary-container opacity-60 washi-tape rotate-6 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant -rotate-1 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAKSC2mnDO5V9MvNjFy8Cfg-juqiVMbqlWfWwuBHy5_2U5qWde0qme7fFcUvXjFF_vBuiUJyJfZCgd_IG9v9Zno7n8CvD5PfYOz9f4ZySEXOwXTVo3NkK5bRcnb1HQ-UwJ4ZbWVLx5IjBKCdqoO78246VTFVhA9xM91eLMtgZ6cKwYhwXY-xoX3Rsx3ym_g5dWKoKcwmRPvXX3w4BmOB_rlWL9HrPU5A84WDVZTIrn1-_b9tcoOpcf64KbjkB2OD8TBqcGJWsdJEwY"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Thu Trang</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-primary-container opacity-60 washi-tape -rotate-2 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant rotate-2 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnPnRzGeXxcooO9mT1dyv5Q9_9ix4GAk-J9Uk8y60vxzzKaSKWmiLShEKOePiwOCvgDYu50ZWAORlGMUis_cUQBryAyQWkwo_zC9DQGx2kCQn8VWcQGlWCn8CYCha-PvxpVPGIxCtoSb16JVIUmM3dqOrPn3ZvGmFAJhXNZAOadgPqGwADlLfsWO1KCAMzYvHw5FL5ROyqBcd--61oWwHVPz8LZrWrRAg3dtvsCd4Go_7zMClbrOz6uFq2dUwSCl3vyuA98KbtDzZz"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Hồng Nhung</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-tertiary-container opacity-60 washi-tape rotate-4 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant -rotate-3 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT9l94znEKbUQCdrQQRfkVFbsivS6-qIZagQf1RucBy9nB6en345XlE1cm6NtGM-rPCoXIeQmqa8G4_wncPiSrLJ6twkWDxX5K961x6mnMXRUxJ6JhsB6xAW6IYnEBdso-oFTjY3fcLkGE20qARmmhBZTtX96BcqovKbpDhQ8QjhhNY4oEkWPm-ne3nrt3O6e_yLgdFo4WrjL8yH9RASeOrHXRDd8temY_Zo4g-EGeUGjBVJtCN70WSVia11f10UwQmSCDZqElj6rZ"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Quốc Cường</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-secondary-container opacity-60 washi-tape -rotate-5 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant rotate-1 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFeagloRQJCTvSj5Tn6iTPsQOthPGdbSiws9s5ujo_1AVBQoBEUpiDnqj4QXkqFJWb5yxqQcPiDwiOIvZP58IEsGaaN-ZG-goQbFMg4gtXF18bQxLuLN2vX250ygZmHix-ge895zSvJ34K0tvpPc4RBx27hry14BtcZahPfWDuwj5cVZWK2rkbmGpfXdQLbAnLSLzckntaT7OW7EiFtVChhra7FVwb4j9N7Qsd8yXkb1Uw_I0v0sIawHSClh_lx9rWI1cy6TXmntir"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Thanh Thảo</p></div></div>
+<div class="relative group"><div class="absolute -top-4 left-1/2 -translate-x-1/2 z-10 w-16 h-4 bg-primary-container opacity-60 washi-tape rotate-1 group-hover:rotate-0 transition-transform"></div><div class="bg-white p-2 pb-4 polaroid-shadow border border-outline-variant -rotate-4 group-hover:rotate-0 transition-transform"><img class="w-full aspect-square object-cover mb-2" data-alt="Primary school student portrait, bright lighting, friendly expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAC1-1oj9RxB_hs1jkmbKoBe4A2vXlOy2Cp6Ae8reNJi58BOJVpQQ5LU2e4CTpo3d8H-dUbqYIp2I64qZhahf5i8LCnupOgylUXa7TxduoF-NOLLPokbtd0xytotETVgh2VjDcE-Hw7MpZ4AnKNQMxxqtrTxPrQ824WL9z1PRfCIPhAtPi0xNH_PgLIJQmGfIfSZC43_WzsixWdyVOIj9N1fepI6cwjPtgnF2je9IF1kL8vWkkamwBNTOR1fdOKUPRKHCFO01-yUZsr"/><p class="text-center font-headline-md text-xs text-on-surface-variant">Minh Hoàng</p></div></div>
+</div>
+</section>
+<!-- Page Footer Decor -->
+<footer class="mt-20 pt-10 border-t-2 border-dashed border-outline-variant flex flex-col items-center gap-4 text-on-surface-variant">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary">edit</span>
+<span class="material-symbols-outlined text-secondary">brush</span>
+<span class="material-symbols-outlined text-tertiary">palette</span>
+</div>
+<p class="font-label-sm uppercase tracking-widest opacity-60">Sổ lưu bút lớp 4C - Niên khóa 2023-2024</p>
+<div class="flex gap-2 pb-10">
+<div class="w-4 h-4 rounded-full bg-primary-fixed"></div>
+<div class="w-4 h-4 rounded-full bg-secondary-fixed"></div>
+<div class="w-4 h-4 rounded-full bg-tertiary-fixed"></div>
+</div>
+</footer>
+</main>
+<!-- Bottom Navigation Shell (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-4 border-t-2 border-dashed border-outline-variant bg-surface-container-low shadow-lg">
+<div class="flex flex-col items-center justify-center text-on-primary-container bg-primary-container rounded-full px-6 py-1 scale-90 duration-150">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors px-4">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="font-label-sm text-label-sm">Messages</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors px-4">
+<span class="material-symbols-outlined">star</span>
+<span class="font-label-sm text-label-sm">Star Moments</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors px-4">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</div>
+</nav>
+<!-- Contextual FAB (Only on main view) -->
+<button class="fixed right-6 bottom-24 md:bottom-10 bg-primary-container text-on-primary-container p-4 rounded-full shadow-lg hover:scale-110 transition-transform z-40 flex items-center gap-2">
+<span class="material-symbols-outlined">add_a_photo</span>
+<span class="hidden md:inline font-label-sm uppercase tracking-wider">Thêm kỷ niệm</span>
+</button>
+</body></html>

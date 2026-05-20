@@ -1,0 +1,1502 @@
+[
+    {
+        "stt": 1,
+        "name": "Bùi Thị Châu Anh",
+        "is_female": true,
+        "portrait": "assets/students/student_0.jpg",
+        "remarks": {
+            "strength": "Trong suốt học kì 1, em đã thể hiện là một học sinh ngoan ngoãn, lễ phép với thầy cô và hòa đồng với bạn bè. Em có ý thức học tập, thực hiện các nhiệm vụ được giao và chấp hành tốt nội quy lớp học.",
+            "improvement": "Sang học kì 2, cô mong em tiếp tục phát huy những ưu điểm của mình và mạnh dạn hơn khi phát biểu ý kiến trong giờ học để kết quả học tập ngày càng tốt hơn."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "10",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "T"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "T"
+            },
+            "Tin học": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "T"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "9",
+                "rating": "T"
+            }
+        }
+    },
+    {
+        "stt": 2,
+        "name": "Hoàng Thị Trâm Anh",
+        "is_female": true,
+        "portrait": "assets/students/student_1.jpg",
+        "remarks": {
+            "strength": "Trong học kì 1, em là học sinh ngoan, có thái độ học tập nghiêm túc và ý thức tự giác trong giờ học. Em luôn cố gắng hoàn thành các nhiệm vụ học tập, kết quả các môn học đạt mức tốt.",
+            "improvement": "Sang học kì 2, cô mong em mạnh dạn hơn trong học tập và tích cực phát biểu để phát huy tốt hơn năng lực của bản thân. Cô tin rằng nếu em cố gắng thêm, kết quả học tập của em sẽ ngày càng tiến bộ hơn."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Khoa học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "H"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "H"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "H"
+            },
+            "Tin học": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "H"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "H"
+            },
+            "Công nghệ": {
+                "score": "7",
+                "rating": "H"
+            }
+        }
+    },
+    {
+        "stt": 3,
+        "name": "Nguyễn Gia Bảo",
+        "is_female": false,
+        "portrait": "assets/students/student_2.jpg",
+        "remarks": {
+            "strength": "Trong học kì 1 em thể hiện là học sinh nhanh nhẹn, có khả năng tiếp thu bài tốt và ý thức học tập rõ ràng. Em chủ động hoàn thành suất xác các nhiệm vụ học tập được giao, kết quả các môn học đều đạt mức tốt.",
+            "improvement": "Sang học kì 2, cô mong em tiếp tục giữ vững tinh thần học tập tích cực và rèn luyện thêm tính cẩn thận khi làm bài để kết quả ngày càng hoàn thiện hơn. Cô tin rằng em sẽ tiếp tục đạt được nhiều kết quả tốt hơn trong thời gian tới."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "T"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "T"
+            },
+            "Tin học": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "T"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "9",
+                "rating": "T"
+            }
+        }
+    },
+    {
+        "stt": 4,
+        "name": "Đinh Huyền Bích",
+        "is_female": true,
+        "portrait": "assets/students/student_3.jpg",
+        "remarks": {
+            "strength": "Trong suốt học kì 1, em là học sinh ngoan ngoãn, lễ phép với thầy cô và hòa đồng với bạn bè. Em lắng nghe và thực hiện tốt các yêu cầu của cô. Kết quả học tập của em ở nhiều môn đạt mức hoàn thành tốt, thể hiện sự cố gắng và tinh thần học tập nghiêm túc.",
+            "improvement": "Sang học kì 2, cô mong em cố gắng hơn trong môn Tiếng Anh, rèn luyện thêm kỹ năng, chú ý nghe giảng và mạnh dạn hỏi cô khi chưa hiểu bài. Cô tin rằng nếu em nỗ lực và tự tin hơn, kết quả học tập của em sẽ ngày càng tiến bộ."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "5",
+                "rating": "H"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "H"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "H"
+            },
+            "Tin học": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "T"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "7",
+                "rating": "H"
+            }
+        }
+    },
+    {
+        "stt": 5,
+        "name": "Hoàng Đức Diện",
+        "is_female": false,
+        "portrait": "assets/students/student_4.jpg",
+        "remarks": {
+            "strength": "Trong học kì 1, em là học sinh ngoan ngoãn, lễ phép với thầy cô và hòa đồng với bạn bè. Em tham gia đầy đủ các hoạt động học tập và sinh hoạt của lớp, chấp hành tốt nội quy trường lớp. Kết quả học tập của em ở các môn học đều đạt mức hoàn thành.",
+            "improvement": "Sang học kì 2, cô mong em chăm chỉ và chủ động hơn trong học tập. Em cần tập trung nghe giảng, thực hiện đầy đủ bài tập trên lớp và ở nhà. Cô tin rằng nếu em cố gắng rèn luyện tinh thần học tập và dành nhiều thời gian hơn cho việc học, kết quả của em sẽ tiến bộ rõ rệt."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Toán": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Khoa học": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Tiếng anh": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "H"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "H"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "H"
+            },
+            "Tin học": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "H"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "H"
+            },
+            "Công nghệ": {
+                "score": "6",
+                "rating": "H"
+            }
+        }
+    },
+    {
+        "stt": 6,
+        "name": "Phùng Ngọc Diệp",
+        "is_female": true,
+        "portrait": "assets/students/student_5.jpg",
+        "remarks": {
+            "strength": "Trong học kì 1, em là học sinh ngoan ngoãn, lễ phép với thầy cô và hòa đồng với bạn bè. Em tham gia đầy đủ các hoạt động học tập và sinh hoạt của lớp, chấp hành tốt nội quy trường lớp. Kết quả học tập của em ở các môn học đều đạt mức hoàn thành.",
+            "improvement": "Sang học kì 2, cô mong em tiếp tục giữ vững tinh thần học tập, chú ý lắng nghe trong giờ học và rèn luyện thêm kỹ năng ở một số môn như Khoa học, Tiếng Anh và Tin học. Em hãy mạnh dạn hỏi cô khi chưa hiểu bài và tích cực hơn trong các hoạt động học tập."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Toán": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Khoa học": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Tiếng anh": {
+                "score": "5",
+                "rating": "H"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "H"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "H"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "H"
+            },
+            "Tin học": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "H"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "H"
+            },
+            "Công nghệ": {
+                "score": "7",
+                "rating": "H"
+            }
+        }
+    },
+    {
+        "stt": 7,
+        "name": "Hà Thùy Dung",
+        "is_female": true,
+        "portrait": "assets/students/student_6.jpg",
+        "remarks": {
+            "strength": "Trong học kì 1, em ngoan ngoãn, lễ phép, hòa đồng với bạn bè và chấp hành tốt nội quy lớp học. Em tham gia đầy đủ các hoạt động học tập, kết quả các môn đạt mức hoàn thành; trong đó môn Khoa học đạt mức hoàn thành tốt.",
+            "improvement": "Sang học kì 2, cô mong em tiếp tục phát huy những ưu điểm đã đạt được, rèn luyện thêm kỹ năng ở môn Tiếng Anh và Tin học, chú ý lắng nghe trong giờ học. Cô tin rằng nếu em cố gắng hơn, kết quả học tập của em sẽ ngày càng tiến bộ."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Toán": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Khoa học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "5",
+                "rating": "H"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "H"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "H"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "H"
+            },
+            "Tin học": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "H"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "H"
+            },
+            "Công nghệ": {
+                "score": "7",
+                "rating": "H"
+            }
+        }
+    },
+    {
+        "stt": 8,
+        "name": "Lê Minh Đức",
+        "is_female": false,
+        "portrait": "assets/students/student_7.jpg",
+        "remarks": {
+            "strength": "Trong học kì 1, em ngoan ngoãn, lễ phép với thầy cô và hòa đồng với bạn bè. Em tham gia đầy đủ các hoạt động học tập và sinh hoạt của lớp, chấp hành tốt nội quy trường lớp. Kết quả các môn học của em đạt mức hoàn thành.",
+            "improvement": "Sang học kì 2, cô mong em chăm chỉ và tập trung hơn trong học tập, chú ý nghe giảng và hoàn thành đầy đủ bài tập. Cô tin rằng nếu em cố gắng và chủ động hơn, kết quả học tập của em sẽ ngày càng tiến bộ."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Toán": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Khoa học": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Tiếng anh": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "H"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "H"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "H"
+            },
+            "Tin học": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "H"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "H"
+            },
+            "Công nghệ": {
+                "score": "6",
+                "rating": "H"
+            }
+        }
+    },
+    {
+        "stt": 9,
+        "name": "Trần Hoàng Hà",
+        "is_female": true,
+        "portrait": "assets/students/student_8.jpg",
+        "remarks": {
+            "strength": "Trong học kì 1, em ngoan ngoãn, lễ phép với thầy cô và hòa đồng với bạn bè. Em tham gia đầy đủ các hoạt động học tập và sinh hoạt của lớp, chấp hành tốt nội quy trường lớp. Kết quả học tập các môn đều đạt mức hoàn thành tốt, nhiều môn đạt điểm cao, thể hiện tinh thần học tập nghiêm túc.",
+            "improvement": "Sang học kì 2, cô mong em tiếp tục giữ vững tinh thần học tập, chăm chỉ, chú ý nghe giảng và hoàn thành tốt các nhiệm vụ được giao. Cô tin rằng nếu em duy trì sự cố gắng này, kết quả học tập của em sẽ luôn đạt mức cao."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "T"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "T"
+            },
+            "Tin học": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "T"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "9",
+                "rating": "T"
+            }
+        }
+    },
+    {
+        "stt": 10,
+        "name": "Bùi Kim Huệ",
+        "is_female": true,
+        "portrait": "assets/students/student_9.jpg",
+        "remarks": {
+            "strength": "Trong học kì 1, em ngoan ngoãn, lễ phép với thầy cô và hòa đồng với bạn bè. Em tham gia đầy đủ các hoạt động học tập và sinh hoạt của lớp, chấp hành tốt nội quy trường lớp. Kết quả học tập các môn đạt mức hoàn thành; trong đó môn Toán và Công nghệ đạt mức hoàn thành tốt.",
+            "improvement": "Sang học kì 2, cô mong em tiếp tục giữ vững tinh thần học tập, chăm chỉ hơn trong giờ học và hoàn thành tốt các nhiệm vụ được giao. Cô tin rằng nếu em cố gắng hơn, kết quả học tập của em sẽ ngày càng tiến bộ."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Toán": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Khoa học": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Tiếng anh": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "H"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "H"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "T"
+            },
+            "Tin học": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "H"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "H"
+            },
+            "Công nghệ": {
+                "score": "7",
+                "rating": "H"
+            }
+        }
+    },
+    {
+        "stt": 11,
+        "name": "Hạ Khánh Huyền",
+        "is_female": true,
+        "portrait": "assets/students/student_10.jpg",
+        "remarks": {
+            "strength": "Trong học kì 1, em ngoan ngoãn, lễ phép với thầy cô và hòa đồng với bạn bè. Em tham gia đầy đủ các hoạt động học tập và sinh hoạt của lớp, chấp hành tốt nội quy trường lớp. Kết quả học tập các môn đạt mức hoàn thành; trong đó môn Toán và Công nghệ đạt mức hoàn thành tốt.",
+            "improvement": "Sang học kì 2, cô mong em tiếp tục giữ vững tinh thần học tập, chăm chỉ hơn trong giờ học và hoàn thành tốt các nhiệm vụ được giao. Cô tin rằng nếu em cố gắng hơn, kết quả học tập của em sẽ ngày càng tiến bộ."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Tiếng anh": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "H"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "T"
+            },
+            "Tin học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "H"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "H"
+            },
+            "Công nghệ": {
+                "score": "8",
+                "rating": "T"
+            }
+        }
+    },
+    {
+        "stt": 12,
+        "name": "Hà Anh Khải",
+        "is_female": false,
+        "portrait": "assets/boy.png",
+        "remarks": {
+            "strength": "Em ngoan ngoãn, lễ phép và hòa đồng với bạn bè. Có ý thức tự giác học tập, lắng nghe bài tốt và hoàn thành đầy đủ nhiệm vụ được giao.",
+            "improvement": "Sang học kì 2, cô mong em tự tin hơn nữa, tích cực phát biểu ý kiến xây dựng bài trên lớp để ngày càng tỏa sáng hơn."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "T"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "T"
+            },
+            "Tin học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "T"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "8",
+                "rating": "T"
+            }
+        }
+    },
+    {
+        "stt": 13,
+        "name": "Hà Thị Thanh Lam",
+        "is_female": true,
+        "portrait": "assets/girl.png",
+        "remarks": {
+            "strength": "Em ngoan ngoãn, lễ phép và hòa đồng với bạn bè. Có ý thức tự giác học tập, lắng nghe bài tốt và hoàn thành đầy đủ nhiệm vụ được giao.",
+            "improvement": "Sang học kì 2, cô mong em tự tin hơn nữa, tích cực phát biểu ý kiến xây dựng bài trên lớp để ngày càng tỏa sáng hơn."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "T"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "T"
+            },
+            "Tin học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "T"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "8",
+                "rating": "T"
+            }
+        }
+    },
+    {
+        "stt": 14,
+        "name": "Hoàng Thị Cẩm Ly",
+        "is_female": true,
+        "portrait": "assets/girl.png",
+        "remarks": {
+            "strength": "Em ngoan ngoãn, lễ phép, chấp hành tốt nội quy lớp học. Tham gia đầy đủ các hoạt động học tập và có ý thức rèn luyện.",
+            "improvement": "Sang học kì 2, cô mong em tập trung hơn nữa, dành nhiều thời gian ôn bài ở nhà và chủ động hỏi thầy cô, bạn bè khi chưa hiểu bài nhé."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Toán": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Tiếng anh": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "H"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "H"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "H"
+            },
+            "Tin học": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "H"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "H"
+            },
+            "Công nghệ": {
+                "score": "6",
+                "rating": "H"
+            }
+        }
+    },
+    {
+        "stt": 15,
+        "name": "Trần Thị Lý",
+        "is_female": true,
+        "portrait": "assets/girl.png",
+        "remarks": {
+            "strength": "Em ngoan ngoãn, lễ phép và hòa đồng với bạn bè. Có ý thức tự giác học tập, lắng nghe bài tốt và hoàn thành đầy đủ nhiệm vụ được giao.",
+            "improvement": "Sang học kì 2, cô mong em tự tin hơn nữa, tích cực phát biểu ý kiến xây dựng bài trên lớp để ngày càng tỏa sáng hơn."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "T"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "H"
+            },
+            "Tin học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "H"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "8",
+                "rating": "T"
+            }
+        }
+    },
+    {
+        "stt": 16,
+        "name": "Đinh Thị Phương Mai",
+        "is_female": true,
+        "portrait": "assets/girl.png",
+        "remarks": {
+            "strength": "Em ngoan ngoãn, lễ phép, chấp hành tốt nội quy lớp học. Tham gia đầy đủ các hoạt động học tập và có ý thức rèn luyện.",
+            "improvement": "Sang học kì 2, cô mong em tập trung hơn nữa, dành nhiều thời gian ôn bài ở nhà và chủ động hỏi thầy cô, bạn bè khi chưa hiểu bài nhé."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Toán": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Khoa học": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Tiếng anh": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "H"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "H"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "H"
+            },
+            "Tin học": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "H"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "H"
+            },
+            "Công nghệ": {
+                "score": "7",
+                "rating": "H"
+            }
+        }
+    },
+    {
+        "stt": 17,
+        "name": "Bùi Đức Mạnh",
+        "is_female": false,
+        "portrait": "assets/boy.png",
+        "remarks": {
+            "strength": "Em ngoan ngoãn, lễ phép và hòa đồng với bạn bè. Có ý thức tự giác học tập, lắng nghe bài tốt và hoàn thành đầy đủ nhiệm vụ được giao.",
+            "improvement": "Sang học kì 2, cô mong em tự tin hơn nữa, tích cực phát biểu ý kiến xây dựng bài trên lớp để ngày càng tỏa sáng hơn."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Toán": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "T"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "T"
+            },
+            "Tin học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "T"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "8",
+                "rating": "T"
+            }
+        }
+    },
+    {
+        "stt": 18,
+        "name": "Hà Bảo Ngọc",
+        "is_female": true,
+        "portrait": "assets/girl.png",
+        "remarks": {
+            "strength": "Em ngoan ngoãn, lễ phép và hòa đồng với bạn bè. Có ý thức tự giác học tập, lắng nghe bài tốt và hoàn thành đầy đủ nhiệm vụ được giao.",
+            "improvement": "Sang học kì 2, cô mong em tự tin hơn nữa, tích cực phát biểu ý kiến xây dựng bài trên lớp để ngày càng tỏa sáng hơn."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "T"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "T"
+            },
+            "Tin học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "T"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "8",
+                "rating": "T"
+            }
+        }
+    },
+    {
+        "stt": 19,
+        "name": "Hoàng Ánh Phương",
+        "is_female": true,
+        "portrait": "assets/girl.png",
+        "remarks": {
+            "strength": "Em là một học sinh xuất sắc, có tinh thần tự giác cao, tiếp thu bài nhanh và luôn tích cực trong các hoạt động học tập của lớp. Kết quả các môn học đều đạt mức rất tốt.",
+            "improvement": "Sang học kì 2, cô mong em tiếp tục duy trì và phát huy tốt những thành tích đã đạt được để gặt hái thêm nhiều kết quả rực rỡ hơn nữa nhé!"
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "10",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "10",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "T"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "T"
+            },
+            "Tin học": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "T"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "9",
+                "rating": "T"
+            }
+        }
+    },
+    {
+        "stt": 20,
+        "name": "Nguyễn Thanh Sơn",
+        "is_female": false,
+        "portrait": "assets/boy.png",
+        "remarks": {
+            "strength": "Em ngoan ngoãn, lễ phép và hòa đồng với bạn bè. Có ý thức tự giác học tập, lắng nghe bài tốt và hoàn thành đầy đủ nhiệm vụ được giao.",
+            "improvement": "Sang học kì 2, cô mong em tự tin hơn nữa, tích cực phát biểu ý kiến xây dựng bài trên lớp để ngày càng tỏa sáng hơn."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Toán": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Tiếng anh": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "T"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "H"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "T"
+            },
+            "Tin học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "T"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "8",
+                "rating": "T"
+            }
+        }
+    },
+    {
+        "stt": 21,
+        "name": "Đoàn Kiến Thi",
+        "is_female": false,
+        "portrait": "assets/boy.png",
+        "remarks": {
+            "strength": "Em ngoan ngoãn, lễ phép và hòa đồng với bạn bè. Có ý thức tự giác học tập, lắng nghe bài tốt và hoàn thành đầy đủ nhiệm vụ được giao.",
+            "improvement": "Sang học kì 2, cô mong em tự tin hơn nữa, tích cực phát biểu ý kiến xây dựng bài trên lớp để ngày càng tỏa sáng hơn."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "T"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "H"
+            },
+            "Tin học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "H"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "8",
+                "rating": "T"
+            }
+        }
+    },
+    {
+        "stt": 22,
+        "name": "Đinh Hà Hoàng Thiên",
+        "is_female": false,
+        "portrait": "assets/boy.png",
+        "remarks": {
+            "strength": "Em ngoan ngoãn, lễ phép và hòa đồng với bạn bè. Có ý thức tự giác học tập, lắng nghe bài tốt và hoàn thành đầy đủ nhiệm vụ được giao.",
+            "improvement": "Sang học kì 2, cô mong em tự tin hơn nữa, tích cực phát biểu ý kiến xây dựng bài trên lớp để ngày càng tỏa sáng hơn."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "T"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "T"
+            },
+            "Tin học": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "T"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "8",
+                "rating": "T"
+            }
+        }
+    },
+    {
+        "stt": 23,
+        "name": "Hà Đinh Văn Toàn",
+        "is_female": false,
+        "portrait": "assets/boy.png",
+        "remarks": {
+            "strength": "Em ngoan ngoãn, lễ phép, chấp hành tốt nội quy lớp học. Tham gia đầy đủ các hoạt động học tập và có ý thức rèn luyện.",
+            "improvement": "Sang học kì 2, cô mong em tập trung hơn nữa, dành nhiều thời gian ôn bài ở nhà và chủ động hỏi thầy cô, bạn bè khi chưa hiểu bài nhé."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Toán": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Tiếng anh": {
+                "score": "6",
+                "rating": "H"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "H"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "H"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "H"
+            },
+            "Tin học": {
+                "score": "7",
+                "rating": "H"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "H"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "H"
+            },
+            "Công nghệ": {
+                "score": "6",
+                "rating": "H"
+            }
+        }
+    },
+    {
+        "stt": 24,
+        "name": "Đoàn Việt Tú",
+        "is_female": false,
+        "portrait": "assets/boy.png",
+        "remarks": {
+            "strength": "Em ngoan ngoãn, lễ phép và hòa đồng với bạn bè. Có ý thức tự giác học tập, lắng nghe bài tốt và hoàn thành đầy đủ nhiệm vụ được giao.",
+            "improvement": "Sang học kì 2, cô mong em tự tin hơn nữa, tích cực phát biểu ý kiến xây dựng bài trên lớp để ngày càng tỏa sáng hơn."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "T"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "H"
+            },
+            "Tin học": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "H"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "9",
+                "rating": "T"
+            }
+        }
+    },
+    {
+        "stt": 25,
+        "name": "Hoàng Gia Vĩ",
+        "is_female": false,
+        "portrait": "assets/boy.png",
+        "remarks": {
+            "strength": "Em ngoan ngoãn, lễ phép và hòa đồng với bạn bè. Có ý thức tự giác học tập, lắng nghe bài tốt và hoàn thành đầy đủ nhiệm vụ được giao.",
+            "improvement": "Sang học kì 2, cô mong em tự tin hơn nữa, tích cực phát biểu ý kiến xây dựng bài trên lớp để ngày càng tỏa sáng hơn."
+        },
+        "grades": {
+            "Tiếng việt": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Toán": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Lịch sử và Địa lý": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Khoa học": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Tiếng anh": {
+                "score": "8",
+                "rating": "T"
+            },
+            "Đạo đức": {
+                "score": "",
+                "rating": "T"
+            },
+            "HĐ trải nghiệm": {
+                "score": "",
+                "rating": "T"
+            },
+            "Giáo dục thể chất": {
+                "score": "",
+                "rating": "H"
+            },
+            "Tin học": {
+                "score": "9",
+                "rating": "T"
+            },
+            "Âm nhạc": {
+                "score": "",
+                "rating": "T"
+            },
+            "Mĩ thuật": {
+                "score": "",
+                "rating": "T"
+            },
+            "Công nghệ": {
+                "score": "9",
+                "rating": "T"
+            }
+        }
+    }
+]

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Year 4C Keepsake - Sổ Tay Lớp 4C</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#360b1e",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#e9e2cd",
+                        "on-primary-container": "#7b4458",
+                        "background": "#f9f9ff",
+                        "outline-variant": "#d5c2c6",
+                        "on-secondary-fixed": "#001d32",
+                        "primary-container": "#ffb7ce",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#864d61",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#f9f9ff",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#ffd9e3",
+                        "on-primary-fixed-variant": "#6a364a",
+                        "surface": "#f9f9ff",
+                        "surface-dim": "#d3daea",
+                        "surface-variant": "#dce2f3",
+                        "primary-fixed-dim": "#fab3ca",
+                        "surface-container-highest": "#dce2f3",
+                        "on-surface-variant": "#514347",
+                        "on-secondary-container": "#265a81",
+                        "inverse-surface": "#2a313d",
+                        "on-background": "#151c27",
+                        "tertiary": "#625e4e",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#cdc6b2",
+                        "inverse-on-surface": "#ebf1ff",
+                        "on-secondary-fixed-variant": "#104a70",
+                        "outline": "#837377",
+                        "secondary": "#30628a",
+                        "surface-container-low": "#f0f3ff",
+                        "secondary-fixed": "#cde5ff",
+                        "tertiary-container": "#d1cbb6",
+                        "surface-container-high": "#e2e8f8",
+                        "on-tertiary-container": "#595645",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#9bcbf8",
+                        "on-surface": "#151c27",
+                        "inverse-primary": "#fab3ca",
+                        "primary": "#864d61",
+                        "on-tertiary-fixed-variant": "#4a4737",
+                        "secondary-container": "#a1d1fe",
+                        "surface-container": "#e7eefe",
+                        "on-tertiary-fixed": "#1e1c0f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "1rem",
+                        "line-height-grid": "24px",
+                        "notebook-padding": "1.5rem",
+                        "page-margin": "2rem"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Be Vietnam Pro"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "1.0", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .plaid-pattern {
+            background-color: #fce4ec;
+            background-image: 
+                repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(213, 194, 198, 0.3) 35px, rgba(213, 194, 198, 0.3) 70px),
+                repeating-linear-gradient(-45deg, transparent, transparent 35px, rgba(255, 183, 206, 0.2) 35px, rgba(255, 183, 206, 0.2) 70px);
+        }
+        .notebook-spiral {
+            background: linear-gradient(90deg, #d1d5db 0%, #f3f4f6 50%, #d1d5db 100%);
+            width: 12px;
+            height: 24px;
+            border-radius: 4px;
+            margin-bottom: 8px;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .washi-tape {
+            mask-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 20" xmlns="http://www.w3.org/2000/svg"><path d="M0 0 L5 2 L10 0 L15 3 L20 0 L25 2 L30 0 L35 3 L40 0 L45 2 L50 0 L55 3 L60 0 L65 2 L70 0 L75 3 L80 0 L85 2 L90 0 L95 3 L100 0 V20 L95 18 L90 20 L85 17 L80 20 L75 18 L70 20 L65 17 L60 20 L55 18 L50 20 L45 17 L40 20 L35 18 L30 20 L25 17 L20 20 L15 18 L10 20 L5 17 L0 20 Z" fill="black"/></svg>');
+            mask-size: cover;
+        }
+        .clueless-sticker {
+            background: linear-gradient(135deg, #864d61 0%, #360b1e 100%);
+            box-shadow: 4px 4px 0px rgba(0,0,0,0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen flex items-center justify-center p-4 plaid-pattern overflow-hidden">
+<!-- Main Notebook Container -->
+<div class="relative w-full max-w-[450px] aspect-[3/4] md:max-w-[550px] transition-all duration-500">
+<!-- TopAppBar Contextual Anchor (Floating Style for Home) -->
+<div class="absolute -top-12 left-0 w-full flex justify-between items-center px-4 z-20">
+<div class="flex items-center gap-2 text-primary font-headline-md text-headline-md drop-shadow-sm">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="hidden md:inline">Year 4C Keepsake</span>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-on-surface-variant hover:scale-110 transition-transform cursor-pointer">settings</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:scale-110 transition-transform cursor-pointer">help_outline</span>
+</div>
+</div>
+<!-- Decorative Elements Around Notebook -->
+<!-- Red Paper Clip -->
+<div class="absolute -top-4 left-10 z-30 transform -rotate-12">
+<div class="w-6 h-16 border-[3px] border-error rounded-full relative">
+<div class="absolute inset-2 border-[2px] border-error rounded-full h-10"></div>
+</div>
+</div>
+<!-- Yellow Star Doodle -->
+<div class="absolute -top-10 right-20 transform rotate-12 animate-pulse">
+<span class="material-symbols-outlined text-yellow-400 text-5xl" style="font-variation-settings: 'FILL' 1;">grade</span>
+</div>
+<!-- Post-it Note Detail -->
+<div class="absolute -top-20 -right-10 w-32 h-32 bg-surface-container-low shadow-md transform rotate-6 p-3 flex flex-col justify-center items-center text-center hidden md:flex border border-outline-variant">
+<p class="font-body-md text-label-sm text-on-surface-variant leading-tight">"Bạn cho tớ tất cả tình yêu thế giới này"</p>
+</div>
+<!-- The Closed Notebook Cover -->
+<div class="w-full h-full bg-primary relative rounded-r-3xl rounded-l-lg shadow-2xl border-l-8 border-primary-fixed-dim overflow-hidden flex flex-col items-center justify-center p-8 group hover:scale-[1.02] transition-transform duration-300">
+<!-- Spiral Binding Detail -->
+<div class="absolute left-1 top-0 bottom-0 flex flex-col justify-around py-8">
+<div class="notebook-spiral"></div>
+<div class="notebook-spiral"></div>
+<div class="notebook-spiral"></div>
+<div class="notebook-spiral"></div>
+<div class="notebook-spiral"></div>
+<div class="notebook-spiral"></div>
+<div class="notebook-spiral"></div>
+<div class="notebook-spiral"></div>
+<div class="notebook-spiral"></div>
+<div class="notebook-spiral"></div>
+</div>
+<!-- Page Stack Effect -->
+<div class="absolute right-0 top-2 bottom-2 w-2 bg-white/30 rounded-r-lg"></div>
+<div class="absolute right-1 top-4 bottom-4 w-2 bg-white/20 rounded-r-lg"></div>
+<!-- Title Section -->
+<div class="z-10 bg-surface-container-lowest/90 p-8 rounded-xl shadow-inner border-2 border-dashed border-outline-variant w-full max-w-xs flex flex-col items-center gap-4">
+<h1 class="font-headline-lg text-headline-lg text-primary text-center leading-tight">Sổ Tay Lớp 4C</h1>
+<div class="w-24 h-1 bg-primary-container rounded-full"></div>
+<p class="font-body-md text-on-surface-variant text-center opacity-80">Niên khóa 2023 - 2024</p>
+</div>
+<!-- Main Action Button -->
+<button class="mt-12 z-10 bg-secondary hover:bg-on-secondary-fixed transition-colors text-white font-headline-md text-headline-md px-12 py-4 rounded-full shadow-lg flex items-center gap-3 transform active:scale-95 duration-150">
+                Mở Sổ
+                <span class="material-symbols-outlined">auto_stories</span>
+</button>
+<!-- Clueless Sticker Style -->
+<div class="absolute bottom-10 transform rotate-3 clueless-sticker px-6 py-2 rounded-full border-2 border-white/20">
+<span class="text-white font-headline-md tracking-tighter italic">Clueless</span>
+</div>
+<!-- Washi Tape Decorative Decor -->
+<div class="absolute top-1/4 -right-4 w-24 h-8 bg-secondary-container washi-tape transform rotate-45 opacity-60"></div>
+<div class="absolute bottom-1/4 -left-4 w-24 h-8 bg-tertiary-container washi-tape transform -rotate-12 opacity-60"></div>
+</div>
+<!-- Navigation Drawer Hint (Side Tabs) -->
+<div class="absolute top-1/2 -right-6 -translate-y-1/2 flex flex-col gap-2 z-0">
+<div class="w-10 h-10 bg-primary-fixed text-on-primary-fixed flex items-center justify-center rounded-r-lg shadow-sm font-label-sm text-xs py-1 px-2 writing-vertical-rl transform hover:translate-x-2 transition-transform cursor-pointer">T9-12</div>
+<div class="w-10 h-10 bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center rounded-r-lg shadow-sm font-label-sm text-xs py-1 px-2 writing-vertical-rl transform hover:translate-x-2 transition-transform cursor-pointer">T1-3</div>
+<div class="w-10 h-10 bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center rounded-r-lg shadow-sm font-label-sm text-xs py-1 px-2 writing-vertical-rl transform hover:translate-x-2 transition-transform cursor-pointer">T4-6</div>
+</div>
+<!-- Floating Doodle at Bottom -->
+<div class="absolute -bottom-16 -right-8 transform -rotate-12 scale-150 opacity-40">
+<span class="material-symbols-outlined text-primary text-6xl">draw</span>
+</div>
+<div class="absolute -bottom-20 -left-10 transform rotate-12">
+<img alt="Doodle" class="w-24 h-24" data-alt="A whimsical, hand-drawn yellow sun doodle with a simple smiling face and spindly rays. The style is child-like and expressive, appearing as if sketched with a crayon directly onto the background. The lines are soft and slightly irregular, contributing to the nostalgic and playful primary school scrapbook aesthetic of the overall interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRAH6D6xg7T7Ft6A9GmuytMdUoAoAQsG735oClvjEg5mKXT325M7_yZn7s6YTIfxszhxOiaCIsdm5sAPIbQbSyGGRBfzDu5B9NfDwesLorDAMrhY3upCfrBpVA6vuecNZ92W6SVZYCAeu-K75SeH6nyrTuxuYa2k2bsL-DDE5XPocd4z_noiSLQzh2Q0RFamGYLEz4YWcsqtce0RbDKS2kBQOoeQ-ouYE3KSC6aakBciLcJtxLIQmQQXCszA1Ni9d1FR1pBUZWc0Kq"/>
+</div>
+</div>
+<!-- Mobile Bottom Navigation (Hidden on start screen as per instructions for Task-focused/Hero screens, but structure kept for design system reference) -->
+<!-- Not rendered to prioritize the "Opening" experience as per the Shell Visibility & Relevance rule for Success/Confirmation/Splash screens. -->
+</body></html>
